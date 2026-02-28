@@ -1,0 +1,5 @@
+{
+  "name": "SafeShield AI",
+  "description": "A cybersecurity assistant that analyzes messages, links, images, and audio to protect users from scams and fraud.",
+  "requestFramePermissions": []
+}
